@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doceria</title>
+    <link rel="shortcut icon" href="img/favicon-16x16.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="topo">
+            <img src="img/favicon.ico" alt="fotochocolate">
+            <h1>Doceria da Marina</h1>
+        </div>
+        <form>
+            <p class="paragrafos">Selecione seu produto:</p>
+            <label>
+                <input type="radio" name="produto" id="produto1" value="bolo de chocolate">
+                Bolo de Chocolate
+            </label>
+            <label>
+                <input type="radio" name="produto" id="produto2" value="brigadeiro">
+                Brigadeiro
+            </label>
+            <label>
+                <input type="radio" name="produto" id="produto3" value="brownie">
+                Brownie
+            </label>
+            <label>
+                <input type="radio" name="produto" id="produto4" value="cookie">
+                Cookie
+            </label>
+            <label>
+                <input type="radio" name="produto" id="produto5" value="cupcake">
+                CupCake
+            </label>
+            <label>
+                <input type="radio" name="produto" id="produto6" value="pão de mel">
+                Pão de Mel
+            </label>
+            <label>
+                <input type="radio" name="produto" id="produto7" value="donuts">
+                Donuts
+            </label>
+
+            <label class="informe-quantidade" for="quantidade">Informe a quantidade:</label>
+            <input type="number" id="quantidadeProduto" name="quantidade" min="1" max="100" value="1">
+
+            <div>
+                <button type="button" id="addCarrinho">Adicionar ao carrinho</button>
+            </div>
+
+            <p class="paragrafo-selecao">Selecione a forma de pagamento:</p>
+            <select name="pagamento" id="pagamento">
+                <option value=""disabled selected>Selecione</option>
+                <option value="pix">Pix</option>
+                <option value="credito">Crédito</option>
+                <option value="debito">Débito</option>
+                <option value="dinheiro">Dinheiro</option>
+            </select>
+
+            <button type="button" id="finalizarCompra">Finalizar compra</button>
+
+            <div>
+                <p id="resProduto"></p>
+                <p id="resQuantidade"></p>
+                <p id="resPagamento"></p>
+            </div>
+            
+        </form>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ab7a57;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+main {
+    background: antiquewhite;
+    padding: 25px;
+    border-radius: 15px;
+    width: 500px;
+    box-shadow: 6px 7px 20px #985b2f;
+}
+
+h1 {
+    color: #985b2f;
+    margin: 10px 0 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+input[type="number"] {
+  width: 130px;
+  padding: 2px;
+  margin: 10px 0;
+  margin-top: 0;
+}
+
+input[type="radio"] {
+  accent-color: #a47148; 
+}
+
+select {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+  margin-bottom: 10px;
+  margin-top: 6px;
+}
+
+button {
+  background: #ab7a57;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.paragrafos{
+    color: #985b2f;
+    margin-bottom: 10px;
+}
+
+.topo {
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  gap: 15px;
+}
+
+.topo img {
+  width: 40px;
+  height: 40px;
+}
+
+.informe-quantidade {
+  margin-bottom: 5px;
+  color: #985b2f;
+}
+
+.paragrafo-selecao{
+    margin-top: 8px;
+    color: #985b2f;
+}
